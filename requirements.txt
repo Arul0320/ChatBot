@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+openai
+tqdm
+python-multipart
